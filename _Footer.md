@@ -1,1 +1,0 @@
-[Microprogram Information Co.,Ltd. / 微程式資訊股份有限公司](https://www.program.com.tw/)
