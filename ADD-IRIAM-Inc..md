@@ -6,3 +6,4 @@ Please place your company/project name here
 # Companies 
 * [Mercari Inc](https://about.mercari.com)
 * [Shiguredo Inc.](https://shiguredo.jp)
+* [IRIAM Inc.](https://iriam.com)
