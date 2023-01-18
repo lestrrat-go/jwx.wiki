@@ -10,3 +10,4 @@ Please place your company/project name here
 * [Shiguredo Inc.](https://shiguredo.jp)
 * [IRIAM Inc.](https://iriam.com)
 * [Mercedes-Benz Tech Innovation GmbH](https://www.mercedes-benz-techinnovation.com)
+* [Firebolt](https://www.firebolt.io/)
