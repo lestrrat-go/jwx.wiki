@@ -11,4 +11,4 @@ Please place your company/project name here
 * [IRIAM Inc.](https://iriam.com)
 * [Mercedes-Benz Tech Innovation GmbH](https://www.mercedes-benz-techinnovation.com)
 * [Firebolt](https://www.firebolt.io/)
-* [DNB]{https://dnb.no}
+* [DNB](https://dnb.no)
