@@ -12,4 +12,4 @@ Please place your company/project name here
 * [Mercedes-Benz Tech Innovation GmbH](https://www.mercedes-benz-techinnovation.com)
 * [Firebolt](https://www.firebolt.io/)
 * [DNB](https://dnb.no)
-* [OpsMx](https://opsmx.io)
+* [OpsMx](https://opsmx.com)
