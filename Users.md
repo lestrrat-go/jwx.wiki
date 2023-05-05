@@ -14,3 +14,4 @@ Please place your company/project name here
 * [Firebolt](https://www.firebolt.io/)
 * [DNB](https://dnb.no)
 * [OpsMx](https://opsmx.com)
+* [Flybits Inc](https://flybits.com)
