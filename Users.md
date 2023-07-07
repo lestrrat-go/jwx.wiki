@@ -4,6 +4,7 @@ Please place your company/project name here
 * [Apache Traffic Control](https://trafficcontrol.apache.org/)
 * [SFTPGo](https://github.com/drakkan/sftpgo)
 * [chi-jwtauth](https://github.com/go-chi/jwtauth)
+* [Dapr](https://dapr.io)
 
 # Companies 
 * [ACTAPORT](https://www.actaport.de)
