@@ -5,6 +5,7 @@ Please place your company/project name here
 * [SFTPGo](https://github.com/drakkan/sftpgo)
 * [chi-jwtauth](https://github.com/go-chi/jwtauth)
 * [Dapr](https://dapr.io)
+* [obligator](https://github.com/anderspitman/obligator)
 
 # Companies 
 * [ACTAPORT](https://www.actaport.de)
