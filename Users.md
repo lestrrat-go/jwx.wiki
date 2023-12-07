@@ -17,3 +17,4 @@ Please place your company/project name here
 * [DNB](https://dnb.no)
 * [OpsMx](https://opsmx.com)
 * [Flybits Inc](https://flybits.com)
+* [Shuttlerock](https://www.shuttlerock.com/)
