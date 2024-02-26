@@ -6,6 +6,7 @@ Please place your company/project name here
 * [chi-jwtauth](https://github.com/go-chi/jwtauth)
 * [Dapr](https://dapr.io)
 * [obligator](https://github.com/anderspitman/obligator)
+* [OpenPubkey]((https://github.com/openpubkey/openpubkey)
 
 # Companies 
 * [ACTAPORT](https://www.actaport.de)
