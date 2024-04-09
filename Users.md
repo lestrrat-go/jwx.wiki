@@ -19,3 +19,4 @@ Please place your company/project name here
 * [OpsMx](https://opsmx.com)
 * [Flybits Inc](https://flybits.com)
 * [Shuttlerock](https://www.shuttlerock.com/)
+* [Mattilsynet](https://mattilsynet.no)
