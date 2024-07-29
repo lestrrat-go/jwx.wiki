@@ -20,3 +20,5 @@ Please place your company/project name here
 * [Flybits Inc](https://flybits.com)
 * [Shuttlerock](https://www.shuttlerock.com/)
 * [Mattilsynet](https://mattilsynet.no)
+* [H2O.ai](https://h2o.ai)
+
