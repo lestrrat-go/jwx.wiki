@@ -21,4 +21,5 @@ Please place your company/project name here
 * [Shuttlerock](https://www.shuttlerock.com/)
 * [Mattilsynet](https://mattilsynet.no)
 * [H2O.ai](https://h2o.ai)
+* [Zeal Instant Games](https://www.zealinstantgames.com/)
 
