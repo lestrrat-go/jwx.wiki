@@ -23,4 +23,5 @@ Please place your company/project name here
 * [H2O.ai](https://h2o.ai)
 * [Zeal Instant Games](https://www.zealinstantgames.com/)
 * [Stash](https://stash.onl)
+* [GiG](https://www.gig.com)
 
